@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+__pycache__/
+.DS_Store
+starter/work/
+starter/output/
+starter/qa/
+starter/transcript/
+starter/shorts/
+starter/music/
+starter/input/

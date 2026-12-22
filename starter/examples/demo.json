@@ -1,0 +1,357 @@
+{
+ "data": {
+  "id": "demo",
+  "board": "Seed",
+  "head": "작은 이야기",
+  "foot": "우리 채널",
+  "fps": 30,
+  "durationInFrames": 489,
+  "phrases": [
+   {
+    "start": 0.3,
+    "lines": [
+     {
+      "mult": 1.0,
+      "toks": [
+       {
+        "text": "작은",
+        "style": "",
+        "glue": false,
+        "ct": [
+         0.3,
+         0.45
+        ]
+       },
+       {
+        "text": "씨앗",
+        "style": "",
+        "glue": false,
+        "ct": [
+         0.65,
+         0.8
+        ]
+       },
+       {
+        "text": "하나가",
+        "style": "",
+        "glue": false,
+        "ct": [
+         1.0,
+         1.15,
+         1.3
+        ]
+       }
+      ]
+     },
+     {
+      "mult": 1.35,
+      "toks": [
+       {
+        "text": "땅에",
+        "style": "",
+        "glue": false,
+        "ct": [
+         1.65,
+         1.8
+        ]
+       },
+       {
+        "text": "떨어졌습니다",
+        "style": "",
+        "glue": false,
+        "ct": [
+         2.0,
+         2.15,
+         2.3,
+         2.45,
+         2.6,
+         2.75
+        ]
+       }
+      ]
+     }
+    ],
+    "end": 3.55
+   },
+   {
+    "start": 3.55,
+    "lines": [
+     {
+      "mult": 1.0,
+      "toks": [
+       {
+        "text": "아무",
+        "style": "",
+        "glue": false,
+        "ct": [
+         3.55,
+         3.7
+        ]
+       },
+       {
+        "text": "일도",
+        "style": "",
+        "glue": false,
+        "ct": [
+         3.9,
+         4.05
+        ]
+       }
+      ]
+     },
+     {
+      "mult": 1.0,
+      "toks": [
+       {
+        "text": "없는",
+        "style": "",
+        "glue": false,
+        "ct": [
+         4.4,
+         4.55
+        ]
+       },
+       {
+        "text": "것",
+        "style": "",
+        "glue": false,
+        "ct": [
+         4.75
+        ]
+       },
+       {
+        "text": "같아도",
+        "style": "",
+        "glue": false,
+        "ct": [
+         4.95,
+         5.1,
+         5.25
+        ]
+       }
+      ]
+     }
+    ],
+    "end": 6.05
+   },
+   {
+    "start": 6.05,
+    "lines": [
+     {
+      "mult": 1.0,
+      "toks": [
+       {
+        "text": "땅속에서는",
+        "style": "",
+        "glue": false,
+        "ct": [
+         6.05,
+         6.2,
+         6.35,
+         6.5,
+         6.65
+        ]
+       }
+      ]
+     },
+     {
+      "mult": 1.35,
+      "toks": [
+       {
+        "text": "뿌리",
+        "style": "y",
+        "glue": false,
+        "ct": [
+         7.0,
+         7.15
+        ]
+       },
+       {
+        "text": "가",
+        "style": "",
+        "glue": true,
+        "ct": [
+         7.35
+        ]
+       },
+       {
+        "text": "내립니다",
+        "style": "",
+        "glue": false,
+        "ct": [
+         7.55,
+         7.7,
+         7.85,
+         8.0
+        ]
+       }
+      ]
+     }
+    ],
+    "end": 8.8
+   },
+   {
+    "start": 8.8,
+    "lines": [
+     {
+      "mult": 1.0,
+      "toks": [
+       {
+        "text": "오늘도",
+        "style": "",
+        "glue": false,
+        "ct": [
+         8.8,
+         8.95,
+         9.1
+        ]
+       },
+       {
+        "text": "물을",
+        "style": "",
+        "glue": false,
+        "ct": [
+         9.3,
+         9.45
+        ]
+       },
+       {
+        "text": "주며",
+        "style": "",
+        "glue": false,
+        "ct": [
+         9.65,
+         9.8
+        ]
+       }
+      ]
+     },
+     {
+      "mult": 1.0,
+      "toks": [
+       {
+        "text": "기다려",
+        "style": "",
+        "glue": false,
+        "ct": [
+         10.15,
+         10.3,
+         10.45
+        ]
+       },
+       {
+        "text": "보세요",
+        "style": "",
+        "glue": false,
+        "ct": [
+         10.65,
+         10.8,
+         10.95
+        ]
+       }
+      ]
+     }
+    ],
+    "end": 11.75
+   },
+   {
+    "start": 11.75,
+    "lines": [
+     {
+      "mult": 1.35,
+      "toks": [
+       {
+        "text": "기다림",
+        "style": "y",
+        "glue": false,
+        "ct": [
+         11.75,
+         11.9,
+         12.05
+        ]
+       },
+       {
+        "text": "은",
+        "style": "",
+        "glue": true,
+        "ct": [
+         12.25
+        ]
+       }
+      ]
+     },
+     {
+      "mult": 1.0,
+      "toks": [
+       {
+        "text": "반드시",
+        "style": "",
+        "glue": false,
+        "ct": [
+         12.6,
+         12.75,
+         12.9
+        ]
+       },
+       {
+        "text": "열매가",
+        "style": "",
+        "glue": false,
+        "ct": [
+         13.1,
+         13.25,
+         13.4
+        ]
+       },
+       {
+        "text": "됩니다",
+        "style": "",
+        "glue": false,
+        "ct": [
+         13.6,
+         13.75,
+         13.9
+        ]
+       }
+      ]
+     }
+    ],
+    "end": 16.3
+   }
+  ],
+  "motifs": [
+   {
+    "kind": "seed",
+    "t": 0.3
+   },
+   {
+    "kind": "fall",
+    "t": 1.65
+   },
+   {
+    "kind": "wait",
+    "t": 3.55
+   },
+   {
+    "kind": "root",
+    "t": 7.0
+   },
+   {
+    "kind": "water",
+    "t": 9.3
+   },
+   {
+    "kind": "sprout",
+    "t": 10.15
+   },
+   {
+    "kind": "tree",
+    "t": 11.75
+   },
+   {
+    "kind": "fruit",
+    "t": 13.1
+   }
+  ]
+ }
+}

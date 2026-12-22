@@ -1,0 +1,18 @@
+[project]
+name = "shorts-starter"
+version = "1.0.0"
+description = "음성으로 세로 쇼츠를 만드는 시작용 도구"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "faster-whisper==1.2.1",
+  "nara-wpe==0.0.11",
+  "numpy>=2.0",
+  "scipy>=1.14",
+  "torch==2.14.1",
+  "torchaudio==2.11.0",
+]
+
+[tool.uv]
+package = false
+# 윈도우 x64를 반드시 풀리게 잠근다 (맥은 시험용)
+environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'", "sys_platform == 'darwin' and platform_machine == 'arm64'", "sys_platform == 'linux' and platform_machine == 'x86_64'"]
